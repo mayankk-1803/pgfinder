@@ -1,0 +1,46 @@
+@import "tailwindcss";
+
+@theme {
+  --color-accent: #3b82f6;
+  --color-light-bg: #ffffff;
+  --color-soft-bg: #f8fafc;
+  --color-mid-bg: #f1f5f9;
+  
+  --font-sans: "Inter", "Poppins", sans-serif;
+  
+  --border-radius-2xl: 1rem;
+}
+
+@layer utilities {
+  .glass {
+    @apply bg-white/70 backdrop-blur-md border border-white/20;
+  }
+}
+
+html, body {
+  @apply bg-slate-50 text-slate-800 font-sans antialiased;
+  min-height: 100vh;
+  margin: 0;
+  padding: 0;
+}
+
+::selection {
+  @apply bg-accent/20 text-accent;
+}
+
+/* Base custom scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  @apply bg-slate-300 rounded-full;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  @apply bg-slate-400;
+}
